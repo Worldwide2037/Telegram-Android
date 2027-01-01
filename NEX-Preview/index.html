@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a111d">
+<title>NEX — Preview</title>
+<style>
+:root{color-scheme:dark;--bg:#080e18;--panel:#101a29;--panel2:#142236;--line:#203149;--text:#eef4fb;--muted:#8fa1b8;--blue:#2588f5;--cyan:#53c9e8}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#18365a 0,transparent 48%),var(--bg);color:var(--text);font-family:Tahoma,"Segoe UI",sans-serif;min-height:100vh;display:flex;justify-content:center}
+.phone{width:min(100%,460px);min-height:100vh;background:linear-gradient(180deg,#0d1725,#09111d 42%);position:relative;padding:18px 16px 90px;overflow:hidden}
+.top{display:flex;align-items:center;justify-content:space-between;margin:8px 2px 22px}.brand{display:flex;align-items:center;gap:10px}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(145deg,#1c8cf8,#17436e);display:grid;place-items:center;box-shadow:0 8px 24px #0879e744}.logo svg{width:25px}.brand b{font-size:22px;letter-spacing:1.8px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:1px;margin-top:2px}.top-actions{display:flex;gap:9px}.iconbtn{width:40px;height:40px;border:1px solid var(--line);background:#122033;border-radius:13px;color:#dce8f6;display:grid;place-items:center}.iconbtn svg{width:19px;height:19px}
+.heading{display:flex;align-items:center;justify-content:space-between;margin:0 2px 14px}.heading h1{font-size:25px;margin:0;font-weight:750}.heading span{font-size:12px;color:var(--muted)}
+.search{height:48px;border:1px solid #20344d;background:#101d2d;border-radius:15px;display:flex;align-items:center;gap:10px;padding:0 14px;margin-bottom:19px;color:var(--muted)}.search svg{width:19px}.search input{border:0;outline:0;background:transparent;color:var(--text);font:inherit;width:100%;font-size:13px}
+.stories{display:flex;gap:15px;overflow:auto;padding:1px 1px 17px;scrollbar-width:none}.story{flex:0 0 58px;text-align:center;color:#aab9cb;font-size:10px}.ring{width:56px;height:56px;border-radius:19px;padding:2px;background:linear-gradient(145deg,#43b7ff,#2254a0);margin-bottom:6px}.avatar{height:100%;border-radius:17px;background:linear-gradient(145deg,#28415e,#172638);display:grid;place-items:center;font-size:18px;color:#dbeeff;border:2px solid #0c1725}.story.add .ring{background:#1b2b40;border:1px dashed #47739e}.story.add .avatar{background:#13253a;color:#58b7ff;font-size:25px}
+.section{display:flex;justify-content:space-between;align-items:center;margin:2px 2px 8px}.section b{font-size:14px}.section a{font-size:11px;color:#64b9ff;text-decoration:none}
+.tabs{display:flex;gap:7px;margin-bottom:8px}.tab{border:1px solid transparent;background:transparent;color:var(--muted);padding:8px 13px;border-radius:11px;font:inherit;font-size:11px}.tab.active{background:#173b60;border-color:#245a88;color:#d9efff}
+.chatlist{display:flex;flex-direction:column}.chat{display:flex;align-items:center;gap:12px;padding:13px 3px;border-bottom:1px solid #18283a}.chat .avatar{width:52px;height:52px;flex:0 0 52px;border-radius:17px;font-size:17px}.chatmain{min-width:0;flex:1}.chatline{display:flex;justify-content:space-between;gap:8px;align-items:center}.chatline strong{font-size:13px;font-weight:650}.time{font-size:10px;color:#7e92aa;white-space:nowrap}.preview{font-size:11px;color:#8fa1b8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:7px}.unread{min-width:19px;height:19px;border-radius:8px;background:#2588f5;color:white;font-size:10px;display:grid;place-items:center;padding:0 5px}.verified{color:#59baff;font-size:12px}.bottom{position:fixed;bottom:0;width:min(100%,460px);height:74px;background:#0d1928ed;border-top:1px solid #1b2b40;display:flex;justify-content:space-around;align-items:center;backdrop-filter:blur(18px);padding-bottom:env(safe-area-inset-bottom)}.nav{border:0;background:none;color:#7e91a8;display:flex;flex-direction:column;align-items:center;gap:5px;font:inherit;font-size:10px;min-width:58px}.nav svg{width:20px;height:20px}.nav.active{color:#59baff}.fab{position:absolute;bottom:91px;left:20px;width:54px;height:54px;border:0;border-radius:18px;background:linear-gradient(145deg,#2c9cff,#1761bd);color:white;box-shadow:0 8px 24px #0879f555;display:grid;place-items:center}.fab svg{width:24px}.note{color:#667c96;text-align:center;font-size:9px;margin-top:16px}
+</style>
+</head>
+<body>
+<main class="phone">
+<header class="top">
+ <div class="brand"><div class="logo"><svg viewBox="0 0 32 32" fill="none"><path d="M7 24V8l18 16V8" stroke="white" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><b>NEX</b><small>MESSENGER</small></div></div>
+ <div class="top-actions"><button class="iconbtn" aria-label="QR"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 14h2v6h-2zM14 18h2v2h-2z"/></svg></button><button class="iconbtn" aria-label="More"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="19" cy="12" r="1.7"/></svg></button></div>
+</header>
+<div class="heading"><h1>گفتگوها</h1><span>همه پیام‌ها در یک‌جا</span></div>
+<label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg><input id="search" placeholder="جستجو در گفتگوها و مخاطبین..." autocomplete="off"></label>
+<div class="stories">
+ <div class="story add"><div class="ring"><div class="avatar">+</div></div>داستان من</div>
+ <div class="story"><div class="ring"><div class="avatar">م</div></div>مهدی</div>
+ <div class="story"><div class="ring"><div class="avatar">A</div></div>Armin</div>
+ <div class="story"><div class="ring"><div class="avatar">N</div></div>NEX Team</div>
+ <div class="story"><div class="ring"><div class="avatar">س</div></div>سارا</div>
+ <div class="story"><div class="ring"><div class="avatar">K</div></div>Kian</div>
+</div>
+<div class="section"><b>پیام‌ها</b><a href="#">ویرایش</a></div>
+<div class="tabs"><button class="tab active" data-filter="all">همه</button><button class="tab" data-filter="personal">شخصی</button><button class="tab" data-filter="groups">گروه‌ها</button><button class="tab" data-filter="channels">کانال‌ها</button></div>
+<div class="chatlist" id="chatlist">
+ <article class="chat" data-kind="channels"><div class="avatar">N</div><div class="chatmain"><div class="chatline"><strong>NEX Updates <span class="verified">●</span></strong><span class="time">۱۰:۲۴</span></div><div class="preview">نسخه آزمایشی رابط کاربری NEX آماده بررسی است.</div></div><span class="unread">3</span></article>
+ <article class="chat" data-kind="personal"><div class="avatar">م</div><div class="chatmain"><div class="chatline"><strong>محمد</strong><span class="time">۰۹:۵۸</span></div><div class="preview">عالیه، بعداً بررسیش می‌کنم.</div></div><span class="unread">2</span></article>
+ <article class="chat" data-kind="groups"><div class="avatar">⚙</div><div class="chatmain"><div class="chatline"><strong>تیم توسعه NEX</strong><span class="time">دیروز</span></div><div class="preview">علی: طراحی صفحه گفتگو هم باید هماهنگ باشه.</div></div></article>
+ <article class="chat" data-kind="personal"><div class="avatar">A</div><div class="chatmain"><div class="chatline"><strong>Armin</strong><span class="time">دیروز</span></div><div class="preview">یک فایل برایت فرستادم.</div></div></article>
+ <article class="chat" data-kind="groups"><div class="avatar">G</div><div class="chatmain"><div class="chatline"><strong>گروه دوستان</strong><span class="time">سه‌شنبه</span></div><div class="preview">پیام جدیدی وجود ندارد</div></div></article>
+</div>
+<p class="note">NEX UI CONCEPT · PREVIEW BUILD</p>
+<button class="fab" aria-label="پیام جدید"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
+<nav class="bottom">
+ <button class="nav active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v9a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4.5A2.5 2.5 0 0 1 4 14.5z"/></svg>گفتگوها</button>
+ <button class="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8" r="3.5"/><path d="M5 21a7 7 0 0 1 14 0"/></svg>مخاطبین</button>
+ <button class="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>کشف</button>
+ <button class="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-1.8 3.1-.2-.1a1.7 1.7 0 0 0-1.8.1 1.7 1.7 0 0 0-.8 1.5v.2H8.8v-.2a1.7 1.7 0 0 0-2.6-1.4l-.2.1-1.8-3.1.1-.1a1.7 1.7 0 0 0 0-2.9l-.1-.1L6 11l.2.1a1.7 1.7 0 0 0 2.6-1.4v-.2h6.4v.2a1.7 1.7 0 0 0 2.6 1.4l.2-.1 1.8 3.1z" transform="translate(0 -1) scale(.92)"/></svg>تنظیمات</button>
+</nav>
+</main>
+<script>
+const search=document.getElementById('search'), chats=[...document.querySelectorAll('.chat')], tabs=[...document.querySelectorAll('.tab')];let filter='all';
+function apply(){const q=search.value.trim().toLocaleLowerCase();chats.forEach(c=>{const matchFilter=filter==='all'||(filter==='personal'&&c.dataset.kind==='personal')||(filter==='groups'&&c.dataset.kind==='groups')||(filter==='channels'&&c.dataset.kind==='channels');c.hidden=!(matchFilter&&c.innerText.toLocaleLowerCase().includes(q));});}
+search.addEventListener('input',apply);tabs.forEach(t=>t.addEventListener('click',()=>{filter=t.dataset.filter;tabs.forEach(x=>x.classList.toggle('active',x===t));apply();}));
+</script>
+</body></html>
